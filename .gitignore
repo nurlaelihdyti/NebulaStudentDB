@@ -1,0 +1,12 @@
+# hasil kompilasi
+out/
+bin/
+*.class
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# catatan: file .jar di folder lib/ SENGAJA ikut di-commit
+# agar dosen bisa langsung menjalankan project tanpa download ulang.
